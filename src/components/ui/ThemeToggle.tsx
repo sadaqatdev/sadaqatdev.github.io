@@ -12,10 +12,12 @@ export default function ThemeToggle() {
 
   useEffect(() => {
     function handleClickOutside(e: MouseEvent) {
+      
       if (ref.current && !ref.current.contains(e.target as Node)) {
         setOpen(false);
       }
     }
+
     document.addEventListener("mousedown", handleClickOutside);
     return () => document.removeEventListener("mousedown", handleClickOutside);
   }, []);
