@@ -19,7 +19,7 @@ export default function Footer() {
           </div>
 
           <p className="text-sm text-gray-500 flex items-center gap-1">
-            Built with <Heart className="w-3 h-3 text-red-400 fill-red-400" /> using Next.js & Flutter expertise
+            Built with <Heart className="w-3 h-3 text-red-400 fill-red-400" /> using Next.js
           </p>
 
           <div className="flex items-center gap-3">

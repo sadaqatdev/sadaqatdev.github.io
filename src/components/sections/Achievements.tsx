@@ -3,7 +3,7 @@
 import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
 import { FadeIn, StaggerContainer, StaggerItem } from "@/components/ui/motion";
-import { Download, DollarSign, Trophy, Award } from "lucide-react";
+import { Download, Award, Trophy, Globe } from "lucide-react";
 
 function AnimatedCounter({
   value,
@@ -78,44 +78,74 @@ function CountUp({ target }: { target: number }) {
 
 const stats = [
   {
+    icon: Trophy,
+    value: 6,
+    suffix: "+",
+    label: "Years Experience",
+    description: "Industry software engineering since 2019",
+    color: "from-amber-500 to-orange-500",
+  },
+  {
     icon: Download,
     value: 5,
     suffix: "M+",
     label: "App Downloads",
-    description: "Across all published applications",
+    description: "Reached by a single consumer app",
     color: "from-blue-500 to-cyan-500",
   },
   {
-    icon: DollarSign,
-    value: 2,
-    suffix: "M+",
-    label: "Revenue Generated",
-    description: "Via AdMob & in-app purchases",
-    color: "from-emerald-500 to-teal-500",
-  },
-  {
-    icon: Trophy,
-    value: 20,
-    suffix: "+",
-    label: "Apps Delivered",
-    description: "Production-ready applications",
-    color: "from-amber-500 to-orange-500",
+    icon: Globe,
+    value: 3,
+    suffix: "",
+    label: "Countries in Banking",
+    description: "Internet banking in Pakistan, Syria & Bahrain",
+    color: "from-purple-500 to-pink-500",
   },
   {
     icon: Award,
-    value: 6,
-    suffix: "+",
-    label: "Companies Served",
-    description: "Global clients across multiple countries",
-    color: "from-purple-500 to-pink-500",
+    value: 1,
+    suffix: "",
+    label: "Peer-Reviewed Paper",
+    description: "Spectrum of Engineering Science, 2025",
+    color: "from-emerald-500 to-teal-500",
   },
 ];
 
-const awards = [
+const awards: { title: string; year: string; description: string; href?: string }[] = [
   {
-    title: "Flutter Forward Online",
-    year: "2023",
-    description: "Participated in Google's Flutter Forward event",
+    title: "Publication: Resource-Aware ML for Cloud-Edge Task Allocation",
+    year: "2025",
+    description:
+      "A small-scale system and federated-learning implications. Spectrum of Engineering Science, Vol. 3, Issue 9.",
+    href: "https://zenodo.org/records/17084703",
+  },
+  {
+    title: "HSE Need-Based Scholarship",
+    year: "2016",
+    description:
+      "Higher Education Society of Pakistan, awarded for academic merit and financial need",
+  },
+  {
+    title: "Prime Minister's Laptop Scheme for Talented Youth",
+    year: "Award",
+    description:
+      "Government of Pakistan, awarded by Karakoram International University for academic performance",
+  },
+  {
+    title: "Academic Reading, Writing & Research Skills",
+    year: "2018",
+    description:
+      "Three-day workshop by the Higher Education Commission of Pakistan",
+  },
+  {
+    title: "Emerging Trends in Technology and Management",
+    year: "2019",
+    description: "Karakoram International University",
+  },
+  {
+    title: "Huawei Routing and Switching",
+    year: "2018",
+    description: "KIU Institute of Professional Development",
   },
   {
     title: "Winner - Flutter Karachi Quiz",
@@ -123,15 +153,9 @@ const awards = [
     description: "First place in Flutter Karachi online quiz competition",
   },
   {
-    title: "Huawei HCIA Certification",
-    year: "Skill Competition",
-    description: "Participated in Huawei HCIA skill competition",
-  },
-  {
-    title: "HEC Research Workshop",
-    year: "Certificate",
-    description:
-      "Three-day workshop on academic research skills under Higher Education Commission Pakistan",
+    title: "Flutter Forward Online",
+    year: "2023",
+    description: "Participated in Google's Flutter Forward event",
   },
 ];
 
@@ -145,7 +169,7 @@ export default function Achievements() {
               Achievements & <span className="gradient-text">Impact</span>
             </h2>
             <p className="text-gray-300 max-w-2xl mx-auto">
-              Measurable results that demonstrate real-world impact
+              Results from industry work, research and study
             </p>
             <div className="w-20 h-1 bg-gradient-to-r from-indigo-500 to-purple-500 mx-auto rounded-full mt-4" />
           </div>
@@ -177,7 +201,7 @@ export default function Achievements() {
         {/* Awards */}
         <FadeIn>
           <h3 className="text-xl font-semibold text-center mb-8">
-            Conferences, Awards & Certificates
+            Publication, Awards & Certificates
           </h3>
         </FadeIn>
         <StaggerContainer className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
@@ -190,7 +214,20 @@ export default function Achievements() {
                     {award.year}
                   </span>
                 </div>
-                <h4 className="font-semibold text-sm mb-1.5">{award.title}</h4>
+                <h4 className="font-semibold text-sm mb-1.5">
+                  {award.href ? (
+                    <a
+                      href={award.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="hover:text-indigo-400 underline underline-offset-2"
+                    >
+                      {award.title}
+                    </a>
+                  ) : (
+                    award.title
+                  )}
+                </h4>
                 <p className="text-xs text-gray-400 leading-relaxed">
                   {award.description}
                 </p>

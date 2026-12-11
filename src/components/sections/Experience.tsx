@@ -5,51 +5,42 @@ import { MapPin, Calendar, Briefcase } from "lucide-react";
 
 const experiences = [
   {
-    company: "Hayaland Inc / AutoVoB",
-    location: "Tokyo, Japan / Dubai, UAE (Remote)",
-    role: "Senior Flutter Developer",
-    period: "Feb 2025 - Present",
+    company: "Neuronix Technologies (Pvt.) Ltd.",
+    location: "Islamabad, Pakistan (Remote)",
+    role: "Senior Software Engineer (Flutter)",
+    period: "Dec 2025 - Present",
     highlights: [
-      "Maintain and develop AutoVoB buying and selling platform",
-      "Develop Nexus Management System, List Automation System, Orders Collection Management",
+      "Migrating the Tabsera Quran application from separate native Android and iOS codebases to a unified Flutter codebase",
+      "Developed core features including the Quran Mushaf interface, audio recitation, Tafseer and multilingual support",
+      "Migrated locally stored user data from legacy Room SQLite and SharedPreferences to Hive and SQLite",
+      "Integrated Firebase Authentication, Firestore, Analytics, Crashlytics and Cloud Messaging alongside REST APIs",
+      "Developing Python backend systems and services that support the mobile application",
+      "Working on Tarteel AI for detecting and correcting mistakes in Quran recitation",
     ],
   },
   {
-    company: "JMM Innovations",
-    location: "Riyadh, Saudi Arabia (Remote)",
-    role: "Senior Flutter Developer",
-    period: "Jun 2022 - 2025",
-    highlights: [
-      "Reduced crash rate by 30% through refactoring MLKit document scanner code base",
-      "Developed reusable architectural components — engineered shared code, packages, and plugins across multiple applications",
-      "Improved 31% app performance by optimizing Google Maps rendering for CargoGuard App",
-      "Ensured offline and online functionality, catering to diverse user needs",
-      "Secure storage, Dio, Encryption, Decryption, Internet banking, Responsive Design, Integration test, Unit test, websockets",
-    ],
-  },
-  {
-    company: "Micro Finance Software and Systems (MFSYS)",
+    company: "Micro Finance Software & Systems (MFSYS)",
     location: "Islamabad, Pakistan",
-    role: "Senior Software Engineer Flutter",
-    period: "Jun 2022 - Present",
+    role: "Senior Software Engineer (Flutter)",
+    period: "Jun 2022 - Feb 2025",
     highlights: [
-      "Built a flexible Android app for CRM, loans, deposits, and transactions with dynamic UI via custom portal",
-      "Created comprehensive Internet banking app handling transactions, statements, and beneficiary management",
-      "Streamlined bank operations across Pakistan, Syria, and Bahrain",
-      "Built user-friendly and reliable applications using Flutter and Java for Android and iOS",
+      "Developed mobile applications covering CRM, loans, deposits and transactions, including dynamic interfaces driven by a custom portal",
+      "Built an internet banking application supporting transactions, statements, beneficiary management and account opening, deployed for users in Pakistan, Syria and Bahrain",
+      "Implemented secure storage, AES encryption, Dio interceptors and WebSocket-based capabilities",
+      "Worked on online and offline workflows in collaboration with UI/UX designers",
     ],
   },
   {
     company: "Raccoon Tech",
     location: "Islamabad, Pakistan",
-    role: "Senior Flutter Developer",
+    role: "Software Engineer",
     period: "Feb 2020 - Jun 2022",
     highlights: [
-      "Developed innovative AI-based tools for image/photo editing, voice changing, and music applications",
-      "Delivered high-quality polished apps to over millions of users",
-      "Generated millions in revenue by integrating AdMob and Facebook Ads",
-      "Specialized in on-device AI integration, enhancing app performance and user experience",
-      "Implemented in-app subscriptions, boosting monetization and user retention",
+      "Developed features for consumer mobile applications, including an application that reached more than five million downloads",
+      "Built photo-editing, voice-changing and music-related products, with image compression, QR scanning, text editing and gallery features",
+      "Worked on on-device machine-learning features and mobile media workflows using Flutter Canvas, Dart image-processing libraries and FFmpeg",
+      "Integrated AdMob, Facebook Ads and in-app subscriptions to support application monetisation",
+      "Built backend services in Python and PyTorch, including face recognition using the FaceNet model",
     ],
   },
   {
@@ -58,21 +49,9 @@ const experiences = [
     role: "Flutter Developer",
     period: "Sep 2019 - Jan 2020",
     highlights: [
-      "Led the development team, overseeing the entire development process and managing code merging",
-      "Developed Ajwae Social Media Platform using MVVM clean architecture and Socket.IO",
-      "Created Twaweza Delivery App, integrating UAE smart card reader, printing SDK, and QR code scanning",
-      "Generated millions in revenue by integrating AdMob and Facebook Ads",
-      "Integrated ChatGPT chatbot in the Happiness Club App",
-    ],
-  },
-  {
-    company: "Dot Asture",
-    location: "Pakistan",
-    role: "Android Developer",
-    period: "Mar 2018 - Aug 2019",
-    highlights: [
-      "Led the team through development, building delivery apps and new Android applications using Java",
-      "MVVM, Retrofit, Glide, Unit/Integration test",
+      "Developed a 2D Ludo game with custom board and token rendering, animations, turn-based logic and multiplayer gameplay",
+      "Built features for Ajwae, a social platform with real-time messaging using Socket.IO",
+      "Developed features for the Twaweza Delivery application, integrating a smart-card reader, a printing SDK and QR-code scanning",
     ],
   },
 ];
@@ -87,7 +66,7 @@ export default function Experience() {
               Work <span className="gradient-text">Experience</span>
             </h2>
             <p className="text-gray-300 max-w-2xl mx-auto">
-              A track record of delivering impactful mobile solutions across global companies
+              Six years of shipping mobile, backend and machine-learning software across fintech, consumer and education products
             </p>
             <div className="w-20 h-1 bg-gradient-to-r from-indigo-500 to-purple-500 mx-auto rounded-full mt-4" />
           </div>

@@ -5,47 +5,47 @@ import {
   Smartphone,
   Brain,
   Landmark,
-  Globe,
+  Cloud,
   Shield,
-  Zap,
+  Cpu,
 } from "lucide-react";
 
 const focusAreas = [
   {
     icon: Brain,
-    title: "AI-Powered Apps",
+    title: "On-Device AI & Perception",
     description:
-      "On-device AI integration with TensorFlow Lite, ML Kit, and AI avatar generators for intelligent user experiences.",
-  },
-  {
-    icon: Landmark,
-    title: "Fintech Solutions",
-    description:
-      "Internet banking, CRM systems, secure transactions, and payment integrations across Pakistan, Syria & Bahrain.",
-  },
-  {
-    icon: Globe,
-    title: "Web3 & Innovation",
-    description:
-      "Web3 integrations, real-time analytics, intelligent automation, and cutting-edge utility applications.",
-  },
-  {
-    icon: Shield,
-    title: "Security & Encryption",
-    description:
-      "Secure storage, Dio encryption/decryption, websockets, and robust data protection for sensitive financial data.",
-  },
-  {
-    icon: Zap,
-    title: "Performance",
-    description:
-      "Optimized Google Maps rendering by 31%, reduced crash rates by 30%, and built offline-first architectures.",
+      "Real-time face identification and YOLO-based object detection and tracking that run on mobile and edge hardware, within tight latency and memory budgets.",
   },
   {
     icon: Smartphone,
-    title: "Cross-Platform",
+    title: "Mobile Engineering",
     description:
-      "Flutter & Dart expertise delivering pixel-perfect apps on Android and iOS from a single codebase.",
+      "Flutter for Android and iOS plus native Android, including a full native-to-Flutter migration.",
+  },
+  {
+    icon: Landmark,
+    title: "Fintech & Banking",
+    description:
+      "Internet banking, CRM, loans, deposits and transactions for users in Pakistan, Syria and Bahrain.",
+  },
+  {
+    icon: Cloud,
+    title: "Backend & Cloud",
+    description:
+      "Python services, REST APIs, Firebase and AWS Amplify behind the apps I ship.",
+  },
+  {
+    icon: Shield,
+    title: "Security",
+    description:
+      "Secure storage, AES encryption, Dio interceptors and WebSockets for sensitive financial data.",
+  },
+  {
+    icon: Cpu,
+    title: "Embedded & Edge Systems",
+    description:
+      "Sensor and actuator integration on Arduino and Raspberry Pi, and resource-aware ML for cloud-edge task allocation, the subject of my peer-reviewed publication.",
   },
 ];
 
@@ -66,27 +66,35 @@ export default function About() {
           <FadeIn direction="left">
             <div className="space-y-5">
               <p className="text-gray-200 leading-relaxed text-lg">
-                Results-driven Flutter developer with{" "}
-                <span className="text-indigo-400 font-semibold">5+ years</span> of
-                experience designing and developing high-performance, cross-platform
-                mobile applications.
+                Senior Software Engineer with{" "}
+                <span className="text-indigo-400 font-semibold">six years</span> of
+                industry experience across mobile, backend and applied machine
+                learning.
               </p>
               <p className="text-gray-300 leading-relaxed text-base">
-                I specialize in <strong className="text-gray-100">fintech solutions</strong>,{" "}
-                <strong className="text-gray-100">Web3 apps</strong>, and{" "}
-                <strong className="text-gray-100">AI-powered</strong> mobile applications,
-                integrating secure transactions, real-time analytics, and intelligent
-                automation. My apps have achieved{" "}
-                <span className="text-indigo-400 font-semibold">5 million downloads</span>{" "}
-                and I have successfully integrated AdMob and in-app purchase features
-                that have generated{" "}
-                <span className="text-indigo-400 font-semibold">millions in revenue</span>.
+                I have built{" "}
+                <strong className="text-gray-100">internet banking</strong> used in
+                Pakistan, Syria and Bahrain, consumer apps including one with more
+                than{" "}
+                <span className="text-indigo-400 font-semibold">5 million downloads</span>,
+                and <strong className="text-gray-100">Python and PyTorch</strong>{" "}
+                backend services such as FaceNet-based face recognition. Today I am
+                migrating the Tabsera Quran app from native Android and iOS to a
+                single Flutter codebase and building the Python services behind it.
               </p>
               <p className="text-gray-300 leading-relaxed text-base">
-                Passionate about building scalable, user-centric applications with a
-                strong focus on security, API integration, and performance
-                optimization. I strive for excellence and innovation, ensuring every
-                project aligns with business objectives and user needs.
+                My focus is real-time, efficient AI that runs where the data is:
+                robot perception, embodied AI, edge intelligence and embedded
+                cyber-physical systems. I am the author of a peer-reviewed paper on{" "}
+                <a
+                  href="https://zenodo.org/records/17084703"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-indigo-400 font-semibold hover:underline"
+                >
+                  resource-aware machine learning for cloud-edge task allocation
+                </a>
+                .
               </p>
               <div className="pt-4">
                 <div className="glass rounded-xl p-4 inline-flex items-center gap-3">
@@ -96,9 +104,9 @@ export default function About() {
                   <div>
                     <div className="text-sm text-gray-400">Education</div>
                     <div className="text-sm font-medium">
-                      BS Information Technology &mdash; Karakoram International University
+                      BS Information Technology &mdash; Karakoram International University (2016&ndash;2020)
                     </div>
-                    <div className="text-xs text-gray-500">CGPA: 3.66/4.0</div>
+                    <div className="text-xs text-gray-500">GPA: 3.66 / 4.00</div>
                   </div>
                 </div>
               </div>

@@ -3,8 +3,8 @@
 import { FadeIn, StaggerContainer, StaggerItem } from "@/components/ui/motion";
 import {
   Cloud,
-  Wrench,
   Blocks,
+  Brain,
   GitBranch,
   Cpu,
 } from "lucide-react";
@@ -13,57 +13,66 @@ import { FlutterIcon } from "@/components/ui/icons";
 const skillCategories = [
   {
     title: "Programming Languages",
-    icon: FlutterIcon,
+    icon: GitBranch,
     color: "from-blue-500 to-cyan-500",
+    skills: ["Python", "Dart", "Java", "Kotlin", "SQL"],
+  },
+  {
+    title: "Machine Learning & Data Science",
+    icon: Brain,
+    color: "from-emerald-500 to-teal-500",
     skills: [
-      "Dart",
-      "Flutter",
-      "Android Native",
-      "Java",
-      "Kotlin",
-      "Python",
-      "PHP",
-      "Node.js",
-      "JavaScript",
+      "PyTorch",
+      "TensorFlow",
+      "scikit-learn",
+      "Pandas",
+      "NumPy",
+      "Matplotlib",
+      "Jupyter",
     ],
   },
   {
-    title: "Backend & Cloud",
-    icon: Cloud,
+    title: "Applied AI & On-Device ML",
+    icon: Cpu,
     color: "from-indigo-500 to-purple-500",
     skills: [
-      "Firebase",
-      "Firestore",
-      "Cloud Functions",
-      "AWS Amplify",
-      "Dart Server Pod",
-      "Push Notifications",
-      "Analytics",
-      "Dynamic Links",
+      "TensorFlow Lite",
+      "Google ML Kit",
+      "YOLO",
+      "OpenCV",
+      "FaceNet",
+      "Edge Inference",
     ],
   },
   {
-    title: "Tools & DevOps",
-    icon: Wrench,
+    title: "Mobile & Cross-Platform",
+    icon: FlutterIcon,
+    color: "from-sky-500 to-blue-600",
+    skills: [
+      "Flutter (Android & iOS)",
+      "Native Android",
+      "Riverpod",
+      "Bloc",
+      "Hive",
+      "SQLite",
+    ],
+  },
+  {
+    title: "Backend, Cloud & DevOps",
+    icon: Cloud,
     color: "from-purple-500 to-pink-500",
     skills: [
-      "Xcode",
-      "Android Studio",
-      "VS Code",
-      "Postman",
-      "GitHub",
-      "GitLab",
-    ],
-  },
-  {
-    title: "CI/CD & Ops",
-    icon: GitBranch,
-    color: "from-pink-500 to-rose-500",
-    skills: [
+      "REST APIs",
+      "Firebase",
+      "AWS Amplify",
+      "Dart Server Pod",
+      "Linux (Ubuntu)",
+      "Git",
       "GitHub Actions",
+      "GitLab",
       "Jenkins",
-      "Firebase Distribution",
       "Codemagic",
+      "Postman",
     ],
   },
   {
@@ -71,35 +80,20 @@ const skillCategories = [
     icon: Blocks,
     color: "from-amber-500 to-orange-500",
     skills: [
+      "Google Maps",
+      "MapBox",
+      "Leaflet",
+      "OpenStreetMap",
+      "OSRM",
       "Stripe",
       "Apple Pay",
       "Google Pay",
-      "Google Maps",
-      "Leaflet Maps",
-      "MapBox",
       "WebRTC",
       "Agora",
       "Socket.IO",
       "MQTT",
       "VOIP",
-      "Riverpod",
-      "Bloc",
-      "GetX",
-      "Provider",
-      "Hive",
-      "SQLite",
-    ],
-  },
-  {
-    title: "AI & ML",
-    icon: Cpu,
-    color: "from-emerald-500 to-teal-500",
-    skills: [
-      "TensorFlow Lite",
-      "ML Kit",
-      "AI Avatar Generator",
-      "ChatGPT Integration",
-      "On-Device AI",
+      "FFmpeg",
     ],
   },
 ];
@@ -115,8 +109,8 @@ export default function Skills() {
               Technical <span className="gradient-text">Skills</span>
             </h2>
             <p className="text-gray-300 max-w-2xl mx-auto">
-              A comprehensive toolkit refined over 5+ years of building
-              production-grade mobile applications
+              A toolkit refined over six years of building production software,
+              from mobile apps and backends to on-device machine learning
             </p>
             <div className="w-20 h-1 bg-gradient-to-r from-indigo-500 to-purple-500 mx-auto rounded-full mt-4" />
           </div>

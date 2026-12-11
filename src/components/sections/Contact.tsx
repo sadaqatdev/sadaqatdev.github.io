@@ -66,8 +66,8 @@ const contactInfo: ContactItem[] = [
   {
     icon: MapPin,
     label: "Location",
-    value: "Pakistan (Open to Remote)",
-    copyValue: "Pakistan (Open to Remote)",
+    value: "Islamabad, Pakistan (Open to Remote)",
+    copyValue: "Islamabad, Pakistan",
     href: "#",
   },
 ];

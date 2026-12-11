@@ -1,10 +1,37 @@
 "use client";
 
 import { FadeIn, StaggerContainer, StaggerItem } from "@/components/ui/motion";
-import { ExternalLink, Star, Download } from "lucide-react";
+import { ExternalLink, Star, Zap } from "lucide-react";
 import { PlayStoreIcon, AppStoreIcon } from "@/components/ui/icons";
 
 const projects = [
+  {
+    title: "Face-Based Attendance System",
+    description:
+      "Real-time face identification with deep-learning models running entirely on-device, addressing latency, privacy and offline availability. The pipeline runs from camera capture and face verification to encrypted cloud sync for institutional record-keeping.",
+    tech: ["On-Device Deep Learning", "Face Recognition", "Edge ML", "Encrypted Cloud Sync"],
+    impact: "Runs fully on-device",
+    category: "On-Device ML",
+    links: {},
+  },
+  {
+    title: "Real-Time Object Detection & Tracking",
+    description:
+      "Low-latency object detection for live security video using lightweight YOLO architectures on edge-capable hardware. Multi-frame verification and confidence thresholding cut false positives, with secure streaming and event logging to a cloud backend.",
+    tech: ["YOLO", "Computer Vision", "Edge Inference", "Video Streaming", "Cloud Logging"],
+    impact: "Low-latency edge inference",
+    category: "Computer Vision",
+    links: {},
+  },
+  {
+    title: "Room Automation & Safety System",
+    description:
+      "Undergraduate thesis: a low-cost assistive system for children, the elderly and persons with disabilities. An Arduino UNO with a relay module switches appliances from a custom Android app over Bluetooth, with temperature monitoring and LPG and smoke alerts on both the device and the app.",
+    tech: ["Arduino UNO", "HC-05 Bluetooth", "DHT-11", "MQ-2 Gas Sensor", "Android"],
+    impact: "Assistive technology prototype",
+    category: "Embedded / IoT",
+    links: {},
+  },
   {
     title: "AI Photo Editor",
     description:
@@ -72,9 +99,9 @@ const projects = [
   {
     title: "Quran Tabsera",
     description:
-      "A beautifully designed Quran app providing an immersive reading and listening experience. Features include verse-by-verse audio, translations, bookmarks, and daily reminders for spiritual growth.",
-    tech: ["Flutter", "Dart", "Firebase", "Audio Player", "REST APIs", "Offline Support"],
-    impact: "Cross-platform Islamic app",
+      "Quran app with a Mushaf reading interface, audio recitation, Tafseer and multilingual support. Currently being migrated from separate native Android and iOS codebases to a single Flutter codebase, backed by Firebase and Python services.",
+    tech: ["Flutter", "Dart", "Firebase", "Hive", "SQLite", "Python", "REST APIs"],
+    impact: "Native to Flutter migration",
     category: "Islamic / Education",
     links: {
       appStore:
@@ -86,8 +113,8 @@ const projects = [
   {
     title: "Internet Banking Suite",
     description:
-      "Comprehensive internet banking application handling transactions, beneficiary management, account statements, and secure money transfers. Deployed across Pakistan, Syria, and Bahrain.",
-    tech: ["Flutter", "Java", "Encryption", "Secure Storage", "Dio", "WebSockets"],
+      "Internet banking application supporting transactions, statements, beneficiary management and account opening, deployed for users in Pakistan, Syria and Bahrain.",
+    tech: ["Flutter", "AES Encryption", "Secure Storage", "Dio", "WebSockets"],
     impact: "Multi-country deployment",
     category: "Fintech",
     links: {},
@@ -105,8 +132,8 @@ export default function Projects() {
               Featured <span className="gradient-text">Projects</span>
             </h2>
             <p className="text-gray-300 max-w-2xl mx-auto">
-              A selection of apps that have reached millions of users and generated
-              significant revenue
+              On-device machine learning, embedded systems and production apps
+              used by millions of people
             </p>
             <div className="w-20 h-1 bg-gradient-to-r from-indigo-500 to-purple-500 mx-auto rounded-full mt-4" />
           </div>
@@ -138,7 +165,7 @@ export default function Projects() {
                   </p>
 
                   <div className="flex items-center gap-2 mb-4">
-                    <Download className="w-4 h-4 text-emerald-400" />
+                    <Zap className="w-4 h-4 text-emerald-400" />
                     <span className="text-sm text-emerald-400 font-medium">
                       {project.impact}
                     </span>

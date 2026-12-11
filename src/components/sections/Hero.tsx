@@ -51,7 +51,7 @@ export default function Hero() {
           transition={{ duration: 0.5, delay: 0.2 }}
           className="text-xl sm:text-2xl md:text-3xl text-gray-300 max-w-3xl mx-auto mb-4 font-light"
         >
-          Senior Mobile Developer &bull; Flutter Specialist
+          Senior Software Engineer &bull; Mobile, AI &amp; Edge ML
         </motion.p>
 
         <motion.p
@@ -60,11 +60,11 @@ export default function Hero() {
           transition={{ duration: 0.5, delay: 0.3 }}
           className="text-lg sm:text-xl text-gray-300 max-w-2xl mx-auto mb-10 leading-relaxed"
         >
-          Building scalable, AI-powered mobile applications with{" "}
+          <span className="text-indigo-400 font-medium">Six years</span>{" "}
+          building production software, from apps with{" "}
           <span className="text-indigo-400 font-medium">5+ million downloads</span>{" "}
-          and generating{" "}
-          <span className="text-indigo-400 font-medium">millions in revenue</span>.
-          Specializing in fintech, AI & Web3 solutions.
+          to multi-country internet banking and real-time, on-device machine
+          learning.
         </motion.p>
 
         <motion.div
@@ -97,10 +97,10 @@ export default function Hero() {
           className="mt-16 grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-2xl mx-auto"
         >
           {[
-            { value: "5+", label: "Years Experience" },
+            { value: "6+", label: "Years Experience" },
             { value: "5M+", label: "App Downloads" },
-            { value: "20+", label: "Apps Delivered" },
-            { value: "6+", label: "Companies" },
+            { value: "3", label: "Countries in Banking" },
+            { value: "1", label: "Peer-Reviewed Paper" },
           ].map((stat) => (
             <div key={stat.label} className="text-center">
               <div className="text-2xl sm:text-3xl font-bold gradient-text">
